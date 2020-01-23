@@ -1,6 +1,6 @@
 ## 1.) Print all parts
 All parts have been constructed in Autodesk Fusion 360 and exported as stl
-https://www.thingiverse.com/ (soon) 
+https://www.thingiverse.com/thing:4123460
 
 ## 2.) Recommended Hardware
 * 1x Raspberry Pi 3B+ 			https://www.amazon.de/Raspberry-1373331-Pi-Modell-Mainboard/dp/B07BDR5PDW
