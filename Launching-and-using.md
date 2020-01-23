@@ -4,6 +4,7 @@
 mkdir /home/pi/.config/lxsession
 mkdir /home/pi/.config/lxsession/LXDE-pi
 sudo cp /etc/xdg/lxsession/LXDE-pi/autostart /home/pi/.config/lxsession/LXDE-pi/
+sudo nano /home/pi/.config/lxsession/LXDE-pi/autostart
 ```
 and paste the following text:
 
@@ -15,7 +16,7 @@ and paste the following text:
 @lxterminal -e bash /home/pi/Drewie/start.sh
 ```
 
-## 2.) Launch manually (it is important to launch it via vnc on the drawbot gui because otherwise the user interface can not be created) ... this will be replaced by an automatic script
+## 2.) Launch manually (it is important to launch it via vnc on the drawbot gui because otherwise the user interface can not be created) ... this will later not be necessary because the startscript will do this
 
 Clone repository on Drawbot Pi via vnc in a terminal
 ```posh
