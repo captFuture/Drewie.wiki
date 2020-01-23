@@ -1,10 +1,16 @@
 ## 1.) Launch (it is important to launch it via vnc on the drawbot gui because otherwise the user interface can not be created) ... this will be replaced by an automatic script
 
-On the Drawbot Pi via vnc in a terminal
+Clone repository on Drawbot Pi via vnc in a terminal
+```posh
+git clone https://github.com/captFuture/Drewie.git
+```
+Install Drewie and dependencies
 ```posh
 cd Drewie
-sudo npm run kiosk
+npm install
+sudo npm run kiosk 
 ```
+(sudo is required to access the gpio pins)
 
 ## 2.) Use
 ```posh
