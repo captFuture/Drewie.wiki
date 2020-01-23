@@ -19,7 +19,7 @@ https://www.thingiverse.com/ (soon)
 * 2x telescopic camera tripod legs (can easily be replaced by wood laths )
 
 ## 3.) Wiring
-![](http://tarantl.com/HexaDrawBot/images/raspberry-pinout.jpg)
+![](http://tarantl.com/HexaDrawBot/images/drewie_wiring_A4988.jpg)
 
 Pins to connect: (Recently updated because of raspberry pwm pins)
 Stepper left: 
