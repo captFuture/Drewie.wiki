@@ -1,4 +1,21 @@
-## 1.) Launch (it is important to launch it via vnc on the drawbot gui because otherwise the user interface can not be created) ... this will be replaced by an automatic script
+## 2.) Add autostart to raspbian Buster
+
+```posh
+mkdir /home/pi/.config/lxsession
+mkdir /home/pi/.config/lxsession/LXDE-pi
+sudo cp /etc/xdg/lxsession/LXDE-pi/autostart /home/pi/.config/lxsession/LXDE-pi/
+```
+and paste the following text:
+
+```posh
+@lxpanel --profile LXDE-pi
+@pcmanfm --desktop --profile LXDE-pi
+@xscreensaver -no-splash
+@point-rpi
+@lxterminal -e bash /home/pi/Drewie/start.sh
+```
+
+## 2.) Launch manually (it is important to launch it via vnc on the drawbot gui because otherwise the user interface can not be created) ... this will be replaced by an automatic script
 
 Clone repository on Drawbot Pi via vnc in a terminal
 ```posh
@@ -8,13 +25,13 @@ Install Drewie and dependencies
 ```posh
 cd Drewie
 npm install
-sudo npm run kiosk 
+sudo npm run
 ```
 (sudo is required to access the gpio pins)
 
-## 2.) Use
+## 3.) Use
 ```posh
-sudo npm run kiosk
+sudo npm run
 ```
 Move the gondola to the zero position by touching the arrows on the display 
 (zero position is ....)
