@@ -19,7 +19,7 @@ https://www.thingiverse.com/ (soon)
 * 2x telescopic camera tripod legs (can easily be replaced by wood laths )
 
 ## 3.) Wiring
-![](http://tarantl.com/HexaDrawBot/images/final-Pi-Pinout.jpg)
+![](http://tarantl.com/HexaDrawBot/images/raspberry-pinout.jpg)
 
 Pins to connect: (Recently updated because of raspberry pwm pins)
 Stepper left: 
@@ -38,5 +38,4 @@ Servo:
 * signal: gpio26 (pin37)
 * The servo needs to be connected to 5v and ground from Stepdown Module
 
-
-![](http://tarantl.com/HexaDrawBot/images/drawbot_wiring_A4988.jpg#123)
+![](http://tarantl.com/HexaDrawBot/images/drewie_wiring_A4988)
