@@ -14,6 +14,8 @@ and paste the following text:
 @xscreensaver -no-splash
 @point-rpi
 @lxterminal -e bash /home/pi/Drewie/start.sh
+
+@chromium-browser --incognito --noerrdialogs --disable-infobars --kiosk http://localhost:3000
 ```
 
 Clone repository on Drawbot Pi via vnc in a terminal
