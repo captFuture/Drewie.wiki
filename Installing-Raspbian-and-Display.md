@@ -13,7 +13,7 @@ Start the Pi, find it on the network (use fing https://www.fing.com/ on your pho
 Connect to it via ssh and then install some things:
 - nodejs (if you follow this tutorial you then will have vnc and rdp on your pi as well, which is very handy.
 ```
-https://thisdavej.com/beginners-guide-to-installing-node-js-on-a-raspberry-pi/
+https://thisdavej.com/beginners-guide-to-installing-node-js-on-a-raspberry-pi/ (use setup 12_ instead of 14_)
 ```
 
 - Display driver
