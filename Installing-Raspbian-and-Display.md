@@ -9,8 +9,15 @@ https://www.raspberrypi.org/forums/viewtopic.php?t=254526
 ```
 
 Start the Pi, find it on the network (use fing https://www.fing.com/ on your phone or PC)
-Install the correct Display driver
 
+Connect to it via ssh and then install some things:
+- nodejs (if you follow this tutorial you then will have vnc and rdp on your pi as well, which is very handy.
+```
+https://thisdavej.com/beginners-guide-to-installing-node-js-on-a-raspberry-pi/
+```
+
+- Display driver
 ```
 http://www.lcdwiki.com/3.2inch_RPi_Display
 ```
+
