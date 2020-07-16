@@ -3,13 +3,15 @@ All parts have been constructed in Autodesk Fusion 360 and exported as stl
 https://www.thingiverse.com/thing:4123460
 
 ## 2.) Recommended Hardware
-* 1x Raspberry Pi 3B+ 			https://www.amazon.de/Raspberry-1373331-Pi-Modell-Mainboard/dp/B07BDR5PDW
-
+* 1x Raspberry Pi4 1GB
+either:
 * 2x A4988 Stepper Module 		https://www.aliexpress.com/item/32951539408.html
 * 1x Stepper Driver carrier Board    https://de.aliexpress.com/item/32961626845.html
 (Attention, the Stepper driver breakout board [has to be modified](https://github.com/captFuture/HexaDrawBot/wiki/Modifying-the-Stepper-Motor-driver-breakout) for correct function otherwise you can damage your raspberry) 
-
 * 2x nema 17 12V Stepper Motor (12V 1,5 to 2,5A) 
+
+or (i am using this now because it is more silent and easier):
+* 2x Makerbase MK42S (https://github.com/makerbase-mks/MKS-SERVO42B)
 
 * 1x 3.2" Raspberry pi touch display (with 3 Hardware buttons if possible) https://joy-it.net/de/products/RB-TFT3.2V2 or https://www.aliexpress.com/item/32965280840.html
 
